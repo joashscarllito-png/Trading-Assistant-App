@@ -1,0 +1,145 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+  background: #081627;
+  color: #e8edf3;
+}
+html, body, #root {
+  min-height: 100%;
+}
+body {
+  margin: 0;
+  padding: 1.5rem;
+}
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+header {
+  margin-bottom: 1.5rem;
+}
+header h1 {
+  font-size: 2.4rem;
+  margin: 0;
+}
+header p {
+  color: #98a8c9;
+}
+.panel {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: rgba(15, 32, 52, 0.9);
+  border: 1px solid rgba(109, 130, 191, 0.18);
+  border-radius: 16px;
+}
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.grid-two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.card {
+  background: #0f1e39;
+  border-radius: 14px;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.symbol-form,
+.risk-form {
+  display: grid;
+  gap: 0.8rem;
+  align-items: end;
+}
+label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+}
+input,
+select {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: #0c1b33;
+  color: #fff;
+}
+button {
+  padding: 0.9rem 1.25rem;
+  border: none;
+  border-radius: 12px;
+  background: #4d7cfe;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover {
+  background: #5f8bff;
+}
+.error-box {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: #591212;
+  border: 1px solid #9f2b2b;
+  border-radius: 14px;
+  color: #ffe4e6;
+}
+.status-list {
+  display: grid;
+  gap: 0.35rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+.status-list li {
+  font-size: 0.92rem;
+  color: #cbd5e1;
+}
+.order-preview,
+.signal-alert {
+  margin-bottom: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+.order-preview {
+  background: rgba(55, 84, 147, 0.9);
+  border: 1px solid rgba(77, 124, 254, 0.35);
+}
+.order-preview h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: #dbeafe;
+}
+.order-preview p {
+  margin: 0.35rem 0;
+  color: #cbd5e1;
+}
+.signal-alert {
+  color: #080f1d;
+}
+.indicator-summary {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.result-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+}
